@@ -3,177 +3,167 @@
 
 <head>
 	<meta charset="UTF-8">
-	<title>Lichen-markdown</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" href="/assets/stylesheet.css">
+	<title></title>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="/assets/css/stylesheet.css">
 </head>
 
 <body>
 	<header>
-		<h1>Lichen-markdown</h1>
+		<h1><a href="index.md">Lichen-Markdown</a></h1>
 
 <p><menu>
-  — <a href="https://codeberg.org/ukrudt-net/lichen-markdown">Code repository</a> — <a href="/cheatsheet">Markdown cheatsheet</a> — <a href="https://lichen.sensorstation.co/">Ancestor lichen</a> — 
-</menu></p>
-
-<p>hey</p>
-
-<ul>
- <li>list</li>
-</ul>
-
-<p><a href="/assets/smallweb_page_network.png">img</a></p>
+— <a href="https://github.com/Ospac/lichen-markdown-custom">Code repository</a> 
+— <a href="cheatsheet.md">Markdown cheatsheet</a> 
+— <a href="about.md">about</a> 
+</menu>
+<a href="/cheatsheet">cheatsheet</a>
+<a href="/cheatsheet.html">cheatsheet.html</a></p>
 	</header>
 	<main>
-		<h1>Markdown helper</h1>
+		<h1>Markdown 도우미</h1>
 
-<p><em>This file is intented to be viewed alongside its source in the lichen cms system. You can see it as intended by following this <a href="cms/edit.php/cheatsheet.md">link</a>, or by right-clicking and selecting <code>view source</code>. See full documentation of this specific flavour of markdown: <a href="https://github.com/michelf/php-markdown?tab=readme-ov-file">PHP Markdown</a></em></p>
+<p><em>이 파일은 lichen CMS에서 원본과 함께 보는 것을 전제로 합니다. 이 <a href="/cms/edit.php/page/cheatsheet.md">링크</a>를 따라가거나 마우스 오른쪽 버튼을 클릭한 뒤 <code>소스 보기</code>를 선택하면 원본을 확인할 수 있습니다. 이 Markdown 문법의 자세한 내용은 <a href="https://github.com/michelf/php-markdown?tab=readme-ov-file">PHP Markdown</a> 문서를 참고하세요.</em></p>
 
-<h2>Headings</h2>
+<h2>제목</h2>
 
-<h1>Heading Level 1</h1>
+<pre><code class="markdown"># 제목 1단계
 
-<h2>Heading Level 2</h2>
+## 제목 2단계
 
-<h3>Heading Level 3</h3>
+### 제목 3단계
+</code></pre>
 
-<h2>Text formatting</h2>
+<h2>텍스트 서식</h2>
 
-<p><em>Italicised text</em>, <strong>bold text</strong> and <code>code text</code>. Code text is made with back-ticks which can be weird to find on some keyboards. Look it up.</p>
+<pre><code class="markdown">_기울임꼴 텍스트_, **굵은 텍스트**, `코드 텍스트`
+</code></pre>
 
-<h2>Blockquote</h2>
+<p>코드 텍스트는 백틱으로 감싸서 작성합니다. 일부 키보드에서는 백틱 키를 찾기 어려울 수 있으니 확인해 보세요.</p>
 
-<blockquote>
-  <p>We live in capitalism. Its power seems inescapable. So did the divine right of kings. Any human power can be resisted and changed by human beings. Resistance and change often begin in art, and very often in our art - the art of words.</p>
-</blockquote>
+<h2>인용문</h2>
 
-<p>Ursula K. Le Guin</p>
+<pre><code class="markdown">&gt; 우리는 자본주의 안에서 살아간다. 자본주의의 힘은 벗어날 수 없을 것처럼 보인다. 왕의 신성한 권리도 그랬다. 인간의 힘이라면 무엇이든 인간의 저항과 노력으로 맞서고 바꿀 수 있다. 저항과 변화는 예술에서 시작되는 경우가 많고, 특히 우리의 예술, 즉 말의 예술에서 시작되는 경우가 많다.
 
-<h2>Ordered list</h2>
+Ursula K. Le Guin
+</code></pre>
 
-<ol>
-<li>A thing</li>
-<li>Another thing</li>
-<li>Even more of a thing</li>
-</ol>
+<h2>번호 매기기 목록</h2>
 
-<h2>Bullet list</h2>
+<pre><code class="markdown">1. 첫번째 항목
+2. 두번째 항목
+3. 세번째 항목
+</code></pre>
 
-<ul>
-<li>One bullet</li>
-<li>Another</li>
-<li>Also another</li>
-</ul>
+<h2>글머리 기호 목록</h2>
 
-<h2>Horizontal ruler</h2>
+<pre><code class="markdown">- 항목 하나
+- 또 다른 항목
+- 또 하나의 항목
+</code></pre>
 
-<hr />
+<h2>가로줄</h2>
 
-<h2>Link</h2>
+<pre><code class="markdown">---
+</code></pre>
 
-<p>This is a fork of <a href="https://lichen.sensorstation.co/unmaintained//">the original php version of lichen</a></p>
+<h2>링크</h2>
 
-<h2>A local image</h2>
+<pre><code class="markdown">[lichen의 원래 PHP 버전](https://lichen.sensorstation.co/unmaintained//)
+</code></pre>
 
-<p><img src="/assets/dandi.jpg" alt="Image alt text here" /></p>
+<h2>로컬 이미지</h2>
 
-<h2>An external image</h2>
+<pre><code class="markdown">![여기에 이미지 대체 텍스트를 입력하세요](/assets/image/index/dandi.jpg)
+</code></pre>
 
-<p><img src="https://cdn.dribbble.com/users/1570563/screenshots/5955986/dandelion_illustration_final_2_4x.jpg" alt="Image alt text here" /></p>
+<h2>외부 이미지</h2>
 
-<h2>Table</h2>
+<pre><code class="markdown">![여기에 이미지 대체 텍스트를 입력하세요](https://cdn.dribbble.com/users/1570563/screenshots/5955986/dandelion_illustration_final_2_4x.jpg)
+</code></pre>
 
-<table>
-<thead>
-<tr>
-  <th>Syntax</th>
-  <th>Cool?</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>Markdown</td>
-  <td>Yes</td>
-</tr>
-<tr>
-  <td>Gemini</td>
-  <td>Yes</td>
-</tr>
-</tbody>
-</table>
+<h2>표</h2>
 
-<h2>Code Block</h2>
+<pre><code class="markdown">| 문법     | 멋진가요? |
+| -------- | ----- |
+| Markdown | 네      |
+| Gemini   | 네      |
+</code></pre>
 
-<pre><code class="ascii">       _                   _ _                _
+<h2>코드 블록</h2>
+
+<pre><code class="markdown">```ascii
+       _                   _ _                _
  _   _| | ___ __ _   _  __| | |_   _ __   ___| |_
 | | | | |/ / '__| | | |/ _` | __| | '_ \ / _ \ __|
 | |_| |   &lt;| |  | |_| | (_| | |_ _| | | |  __/ |_
  \__,_|_|\_\_|   \__,_|\__,_|\__(_)_| |_|\___|\__|
+```
 </code></pre>
 
-<h2>Footnote</h2>
+<h2>각주</h2>
 
-<p>Here's a sentence with a footnote. <sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
+<pre><code class="markdown">각주가 있는 문장입니다. [^1]
 
-<h2>Code comment</h2>
+[^1]: 이것은 각주입니다.
+</code></pre>
 
-<!-- This is a comment -->
+<h2>코드 주석</h2>
 
-<p>A comment will not be displayed, it is used for leaving comments for people editing the source of a page.</p>
+<pre><code class="html">&lt;!-- This is a comment --&gt;
+</code></pre>
 
-<h2>Heading ID</h2>
+<p>주석은 화면에 표시되지 않습니다. 페이지 원본을 편집하는 사람에게 메모를 남길 때 사용합니다.</p>
 
-<h3 id="cool-id">Heading with an id</h3>
+<h2>제목 ID</h2>
 
-<p><a href="#cool-id">This is a link to the heading id</a></p>
+<pre><code class="markdown">### ID가 있는 제목 {#cool-id}
 
-<h2>Definition List</h2>
+[제목 ID로 연결되는 링크입니다](#cool-id)
+</code></pre>
 
-<dl>
-<dt>term</dt>
-<dd>definition</dd>
-</dl>
+<h2>정의 목록</h2>
 
-<h2>Escaping characters</h2>
+<pre><code class="markdown">용어
+: 정의
+</code></pre>
 
-<p>Markdown symbols needs to be escaped when not used for markdown. Backslash is used for this: &#92; &#35; &#42; &#95; &#42;&#42; etc.</p>
+<h2>특수 문자 이스케이프</h2>
 
-<h2>Embedded HTML</h2>
+<p>Markdown 기호를 문법이 아닌 일반 문자로 사용하려면 이스케이프해야 합니다. 이때 백슬래시를 사용합니다.</p>
 
-<p>Pure HTML can be embedded in Markdown as below:</p>
+<pre><code class="markdown">\\ \# \* \_ \*\*
+</code></pre>
 
-<div style="background-color: #ff8800">
-<p>Text with Orange Background</p>
-</div>
+<h2>HTML 삽입</h2>
 
-<p>To place Markdown inside HTML, specify the <code>markdown="1"</code> attribute:</p>
+<p>아래와 같이 순수한 HTML을 Markdown 안에 삽입할 수 있습니다.</p>
 
-<div style="background-color: #ff8800">
+<pre><code class="html">&lt;div style="background-color: #ff8800"&gt;
+&lt;p&gt;주황색 배경의 텍스트&lt;/p&gt;
+&lt;/div&gt;
+</code></pre>
 
-<h3>Heading with Orange Background</h3>
+<p>HTML 안에 Markdown을 넣으려면 <code>markdown="1"</code> 속성을 지정하세요.</p>
 
-</div>
-
-<div class="footnotes" role="doc-endnotes">
-<hr />
-<ol>
-
-<li id="fn:1" role="doc-endnote">
-<p>This is the footnote.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#8617;&#xFE0E;</a></p>
-</li>
-
-</ol>
-</div>
+<pre><code class="html">&lt;div style="background-color: #ff8800" markdown="1"&gt;
+### 주황색 배경의 제목
+&lt;/div&gt;
+</code></pre>
 	</main>
 	<footer>
 		<p>Low consumption website &bull; No trackers</p>
 
 <p><a class="lichen-plug" href="https://lichen.commoninternet.net">
-  <img src="/assets/lichen-small.svg" width="16" height="16" alt="Lichen" style="margin-bottom: 0.25rem;"></p>
+  <img src="/assets/image/lichen-small.svg" width="16" height="16" alt="Lichen" style="margin-bottom: 0.25rem;"></p>
 
 <p><small>Built with Lichen-Markdown</small></p>
 
 <p></a></p>
+
+<div class="page-size-wrapper">
+    Page Size: <span id="page-size">7.54 KB</span>
+</div>
 	</footer>
 </body>
 
